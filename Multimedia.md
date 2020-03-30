@@ -6,3 +6,4 @@
 6. https://www.cnblogs.com/eret9616/p/9465812.html
 7. https://zhuanlan.zhihu.com/p/41866789
 8. https://zhuanlan.zhihu.com/p/34627352: MediaSession Introduction
+9. https://riptutorial.com/ffmpeg : Getting started with FFmpeg
