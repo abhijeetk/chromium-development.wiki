@@ -7,4 +7,4 @@
 7. https://zhuanlan.zhihu.com/p/41866789
 8. https://zhuanlan.zhihu.com/p/34627352: MediaSession Introduction
 9. https://riptutorial.com/ffmpeg : Getting started with FFmpeg
-10.https://www.jianshu.com/p/7f675764704b : "FFmpeg Basics" Chinese version-01-FFmpeg basic introduction
+10. https://www.jianshu.com/p/7f675764704b : "FFmpeg Basics" Chinese version-01-FFmpeg basic introduction
