@@ -1,0 +1,1 @@
+* Remove all local branches except 'master': `git branch | grep -v '^*' | xargs git branch -D`
