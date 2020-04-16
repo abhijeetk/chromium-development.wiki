@@ -12,6 +12,8 @@
 12. https://github.com/leandromoreira/ffmpeg-libav-tutorial : Ffmpeg libav tutorial
 13. http://slhck.info/ffmpeg-encoding-course/#/ : FFMPEG ENCODING AND EDITING COURSE
 14. https://slhck.info/posts/ : Blog by Warner Robitza
-15. https://www.youtube.com/watch?v=Ov3GXhorrJE&list=PLLgJJsrdwhPwLOC5aNH8hLTlQYOeESORS : Audio Programming for Beginners Tutorial
+15. https://www.youtube.com/watch?v=Ov3GXhorrJE&list=PLLgJJsrdwhPwLOC5aNH8hLTlQYOeESORS : (The Audio Programmer) Audio Programming for Beginners Tutorial
 16. https://www.youtube.com/watch?v=lIeP5nbnpeE&list=PLEETnX-uPtBVpZvp-R2daNfy9k3-L-Q3u : (
 thebennybox) Audio Programming Tutorial
+17. https://www.youtube.com/playlist?list=PLdtjwFbCsKQr853VgfGyWjkeIog-R4iJ0 : (
+Dan Prince) Learn Audio DSP
