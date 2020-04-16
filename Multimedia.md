@@ -9,3 +9,5 @@
 9. https://riptutorial.com/ffmpeg : Getting started with FFmpeg
 10. https://www.jianshu.com/p/7f675764704b : "FFmpeg Basics" Chinese version-01-FFmpeg basic introduction
 11. https://www.joshuacasper.com/ableton-tutorials/bit-rate-vs-bit-depth/ : Digital Audio: Bit Rate vs. Bit Depth & File Size
+12. https://github.com/leandromoreira/ffmpeg-libav-tutorial : Ffmpeg libav tutorial
+13. http://slhck.info/ffmpeg-encoding-course/#/ : FFMPEG ENCODING AND EDITING COURSE
