@@ -17,3 +17,6 @@
 thebennybox) Audio Programming Tutorial
 17. https://www.youtube.com/playlist?list=PLdtjwFbCsKQr853VgfGyWjkeIog-R4iJ0 : (
 Dan Prince) Learn Audio DSP
+18. https://developer.mozilla.org/en-US/docs/Web/Media : Web media technologies 👍 
+19. http://lehman.edu/faculty/hoffmann/itc/techteach/audio/audiotechinfo.html : Audio -- basic technical information
+20. https://larsimmisch.github.io/pyalsaaudio/terminology.html : PCM Terminology and Concepts
