@@ -20,3 +20,6 @@ Dan Prince) Learn Audio DSP
 18. https://developer.mozilla.org/en-US/docs/Web/Media : Web media technologies 👍 
 19. http://lehman.edu/faculty/hoffmann/itc/techteach/audio/audiotechinfo.html : Audio -- basic technical information
 20. https://larsimmisch.github.io/pyalsaaudio/terminology.html : PCM Terminology and Concepts
+21. https://www.youtube.com/watch?v=3dET-EoIMM8 : YCbCr and RGB Colour
+22. https://www.youtube.com/watch?v=ZJXczn_jPLQ : Progressive and Interlaced
+
