@@ -22,4 +22,4 @@ Dan Prince) Learn Audio DSP
 20. https://larsimmisch.github.io/pyalsaaudio/terminology.html : PCM Terminology and Concepts
 21. https://www.youtube.com/watch?v=3dET-EoIMM8 / https://www.youtube.com/watch?v=SjN_vCDi6_I : YCbCr and RGB Colour
 22. https://www.youtube.com/watch?v=ZJXczn_jPLQ : Progressive and Interlaced
-23. https://www.youtube.com/watch?v=DoxMtUatsLg : Chroma sub sampling
+23. https://www.youtube.com/watch?v=DoxMtUatsLg 👍  / https://www.youtube.com/watch?v=fkz2-JVaYDk&t=3s / https://www.youtube.com/watch?v=7JYZDnenaGc : Chroma subsampling
