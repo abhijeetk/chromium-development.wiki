@@ -26,3 +26,4 @@ Dan Prince) Learn Audio DSP
 24. https://www.youtube.com/watch?v=wEL87lznGrg : The Pitch and Loudness of Sound, and a Comparison of Audible Frequency Ranges
 25. https://www.khanacademy.org/science/physics/mechanical-waves-and-sound#sound-topic
 26. https://www.youtube.com/watch?v=UklDSMG9ffU&feature=youtu.be : MSE background
+27. https://learningsynths.ableton.com/en/ : WebAudio : Get started making sounds
