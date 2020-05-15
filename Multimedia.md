@@ -27,3 +27,5 @@ Dan Prince) Learn Audio DSP
 25. https://www.khanacademy.org/science/physics/mechanical-waves-and-sound#sound-topic
 26. https://www.youtube.com/watch?v=UklDSMG9ffU&feature=youtu.be : MSE background
 27. https://learningsynths.ableton.com/en/ : WebAudio : Get started making sounds
+28. https://developers.google.com/web/fundamentals/media/manipulating/cheatsheet : Media Manipulation Cheat Sheet
+29. https://developers.google.com/web/fundamentals/media/mse/seamless-playback?hl=pt-BR : Media Source Extensions for Audio
