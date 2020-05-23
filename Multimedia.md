@@ -29,3 +29,6 @@ Dan Prince) Learn Audio DSP
 27. https://learningsynths.ableton.com/en/ : WebAudio : Get started making sounds
 28. https://developers.google.com/web/fundamentals/media/manipulating/cheatsheet : Media Manipulation Cheat Sheet
 29. https://developers.google.com/web/fundamentals/media/mse/seamless-playback?hl=pt-BR : Media Source Extensions for Audio
+30. https://trac.ffmpeg.org/wiki/HWAccelIntro : wiki:HWAccelIntro
+31. https://www.raspberrypi.org/forums/viewtopic.php?t=268356 : 
+Video acceleration on the Raspberry Pi 4
