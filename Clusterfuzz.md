@@ -20,7 +20,7 @@
 
    > v8_enable_verify_heap = true
 3. Build code
-   `CHROMIUM_SRC > gn args out/clusteruzz ninja -C out/clusteruzz gn_all`
+   `CHROMIUM_SRC > ninja -C out/clusteruzz gn_all`
 
 * From clusterfuzz folder created in steo 1, run :
 
