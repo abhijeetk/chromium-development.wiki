@@ -1,0 +1,4 @@
+- [Surface Aggregation](https://docs.google.com/presentation/u/4/d/14FlKgkh0-4VvM5vLeCV8OTA7YoBasWlwKIJyNnUJltM/htmlpresent)
+- [Direct GPU buffer copy in CEF](http://wiki.nervtech.org/doku.php?id=public:projects:cef_direct_copy:cef_direct_copy)
+- [Basic 2D Rasterization](https://magcius.github.io/xplain/article/rast1.html)
+- [Porter/Duff Compositing and Blend Modes](http://ssp.impulsetrain.com/porterduff.html)
