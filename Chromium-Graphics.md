@@ -2,3 +2,7 @@
 - [Direct GPU buffer copy in CEF](http://wiki.nervtech.org/doku.php?id=public:projects:cef_direct_copy:cef_direct_copy)
 - [Basic 2D Rasterization](https://magcius.github.io/xplain/article/rast1.html)
 - [Porter/Duff Compositing and Blend Modes](http://ssp.impulsetrain.com/porterduff.html)
+- [Windows Video Overlays](https://docs.google.com/document/d/1hmjMKb1DU9ZD2_NzPfFQYGFS1Urc4dqr_mdGdQxPT-M/edit#heading=h.7nki9mck5t64)
+- [cc::Surfaces for Video](https://docs.google.com/document/d/1tIWUfys0fH2L7h1uH8r53uIrjQg1Ee15ttTMlE0X2Ow/edit#heading=h.5x0d5h95i329)
+- [Viz for WebView](https://docs.google.com/document/d/1s0cVEIvt8jrZpzAAHERWPSe_pjowum8RrCK1M00VzQA/edit#)
+- [How cc Works](https://chromium.googlesource.com/chromium/src/+/master/docs/how_cc_works.md)
