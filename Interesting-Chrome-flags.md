@@ -1,0 +1,2 @@
+- chrome://process-internals/#web-contents
+- chrome://discards/graph 
